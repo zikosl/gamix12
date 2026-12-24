@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="198 150 680 680" width="512" height="512">
+  <g fill="#FFFFFF" fill-rule="evenodd">
+    <!-- Main G + upper wing -->
+    <path d="M839 182 L788 288 L537 402 L423 632 L423 637 L513 706 L599 643 L631 583 L502 583 L614 506 L746 506 L656 685 L514 798 L330 660 L499 324 Z"/>
+    <!-- Eagle head with eye cutout -->
+    <path d="M516 270 L446 324 L469 330 L468 333 L375 509 L342 411 L293 395 L275 395 L250 406 L239 420 Q235 390 245 369 Q257 351 281 348 L316 311 Z M380 327 L348 358 L313 349 Z"/>
+    <!-- Middle wing feather -->
+    <path d="M772 320 L723 414 L576 452 L516 498 L558 412 Z"/>
+    <!-- Neck diamond accent -->
+    <path d="M331 442 L363 535 L307 645 L270 559 Z"/>
+  </g>
+</svg>

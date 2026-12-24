@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# v4
+# v5
 # Generated on 2026-12-22
 
 CACHE:
@@ -11,6 +11,11 @@ CACHE:
 ../../../includes/assets/icons/favicon.ico
 ../../../includes/assets/icons/peeking-cat.svg
 ../../../includes/assets/icons/webkitty.svg
+../../../includes/assets/icons/gamix-badge.svg
+../../../includes/assets/icons/gamix-logo.png
+../../../includes/assets/icons/gamix-mark.png
+../../../includes/assets/icons/gamix-mark.svg
+../../../includes/assets/icons/gamix-watermark.svg
 ../../../includes/assets/icons/cat-face.svg
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css

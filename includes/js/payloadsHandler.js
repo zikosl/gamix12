@@ -136,20 +136,20 @@ function renderPayloads(payloads) {
 
             payloadCard.innerHTML =
                 '<button class="w-full payloadContainer">' +
-                '<div class="bg-gray-800 border border-white/20 rounded-xl p-6 h-full">' +
+                '<div class="gamix-payload-card bg-gray-800 border border-white/20 rounded-xl p-6 h-full">' +
                 '<div class="flex items-start justify-between mb-4">' +
                 '<div class="flex items-center space-x-3">' +
                 '<div>' +
                 '<h3 class="text-start font-semibold text-white text-lg">' + payload.name + '</h3>' +
-                '<p class="text-start text-cyan-300" style="font-size: 0.75rem">' + payload.author + '</p>' +
+                '<p class="payload-author text-start text-cyan-300" style="font-size: 0.75rem">' + payload.author + '</p>' +
                 '</div>' +
                 '</div>' +
-                '<span class="px-2 py-1 rounded-full text-xs border ' + getPayloadCategoryClass(payload.category) + '">' +
+                '<span class="payload-category-pill px-2 py-1 rounded-full text-xs border ' + getPayloadCategoryClass(payload.category) + '">' +
                 payload.category +
                 '</span>' +
                 '</div>' +
                 '<p class="text-start text-white/70 text-sm leading-relaxed">' + payload.description + '</p>' +
-                '<div class="flex items-center justify-between text-xs text-white/60">' +
+                '<div class="payload-meta flex items-center justify-between text-xs text-white/60">' +
                 specificFwHtml +
                 internetRequiredHtml +
                 '</div>' +

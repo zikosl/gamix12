@@ -958,3 +958,259 @@ html[dir="rtl"] #autoJbTimer {
     flex-wrap: wrap;
     justify-content: center;
 }
+
+/* ==========================================
+   Gamix Brand Identity Layout Rules
+   ========================================== */
+.gamix-header-left {
+    display: flex;
+    align-items: center;
+}
+
+.gamix-brand-lockup {
+    display: flex;
+    align-items: center;
+    margin-right: 12px;
+    padding-right: 12px;
+    border-right: 1px solid rgba(255, 255, 255, 0.14);
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+html[dir="rtl"] .gamix-brand-lockup {
+    margin-right: 0;
+    margin-left: 12px;
+    padding-right: 0;
+    padding-left: 12px;
+    border-right: none;
+    border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.gamix-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    flex-shrink: 0;
+}
+
+.gamix-brand-icon img {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.gamix-brand-wordmark {
+    margin-left: 9px;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    line-height: 1;
+}
+
+html[dir="rtl"] .gamix-brand-wordmark {
+    margin-left: 0;
+    margin-right: 9px;
+}
+
+#initial-screen header button {
+    border-radius: 9px;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 6px;
+}
+
+html[dir="rtl"] #initial-screen header button {
+    margin-right: 0;
+    margin-left: 6px;
+}
+
+#updateCache {
+    padding: 0 14px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+
+#ps-logo-container {
+    width: 176px;
+    height: 176px;
+    padding: 0 !important;
+}
+
+#ps-logo {
+    width: 112px !important;
+    height: 112px !important;
+    margin: 0 !important;
+}
+
+.gamix-hero-ring {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    bottom: -12px;
+    left: -12px;
+    border-radius: 50px;
+    pointer-events: none;
+}
+
+.gamix-hero-wordmark {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 22px;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.gamix-hero-title {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.24em;
+    line-height: 1.1;
+    padding-left: 0.24em;
+}
+
+.gamix-hero-tagline {
+    margin-top: 6px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    padding-left: 0.28em;
+}
+
+#choosejb-initial {
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-top: 10px;
+}
+
+#exploit-status-panel,
+#payloadsSection {
+    border-radius: 14px;
+}
+
+#exploitRun {
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+    border-radius: 10px;
+}
+
+.payload-category-pill {
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 700;
+    font-size: 0.68rem;
+}
+
+.payload-meta {
+    margin-top: 10px;
+}
+
+.gamix-about-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.gamix-about-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+    margin-right: 12px;
+}
+
+html[dir="rtl"] .gamix-about-logo {
+    margin-right: 0;
+    margin-left: 12px;
+}
+
+#about-popup,
+#settings-popup,
+#theme-popup,
+#choose-fanThreshold {
+    border-radius: 14px;
+}
+
+@media (max-width: 560px) {
+    .gamix-brand-wordmark {
+        display: none;
+    }
+
+    .gamix-brand-lockup {
+        margin-right: 8px;
+        padding-right: 8px;
+    }
+
+    #ps-logo-container {
+        width: 152px;
+        height: 152px;
+    }
+
+    #ps-logo {
+        width: 96px !important;
+        height: 96px !important;
+    }
+
+    .gamix-hero-title {
+        font-size: 1.6rem;
+    }
+}
+
+/* Gamix Social & Website Links */
+.gamix-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.gamix-hero-links {
+    margin-top: 16px;
+}
+
+.gamix-about-links {
+    justify-content: flex-start;
+    margin-top: 12px;
+}
+
+.gamix-link-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 14px;
+    margin: 4px 6px;
+    border-radius: 9999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+}
+
+.gamix-link-pill svg {
+    margin: 0 7px 0 0 !important;
+    flex-shrink: 0;
+}
+
+html[dir="rtl"] .gamix-link-pill svg {
+    margin: 0 0 0 7px !important;
+}
+
+.gamix-about-links .gamix-link-pill {
+    margin: 4px 8px 4px 0;
+    padding: 6px 12px;
+    font-size: 0.78rem;
+}
+
+html[dir="rtl"] .gamix-about-links .gamix-link-pill {
+    margin: 4px 0 4px 8px;
+}

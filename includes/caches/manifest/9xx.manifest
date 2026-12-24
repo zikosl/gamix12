@@ -36,6 +36,11 @@ CACHE:
 ../../../includes/js/languages/ja.js
 ../../../includes/js/languages/pl.js
 ../../../includes/assets/icons/webkitty.svg
+../../../includes/assets/icons/gamix-badge.svg
+../../../includes/assets/icons/gamix-logo.png
+../../../includes/assets/icons/gamix-mark.png
+../../../includes/assets/icons/gamix-mark.svg
+../../../includes/assets/icons/gamix-watermark.svg
 ../../../includes/assets/icons/favicon.ico
 ../../../includes/js/deliverPayload.js
 ../../../includes/payloads/Bins/WebRTE.bin

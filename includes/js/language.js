@@ -182,7 +182,8 @@ function applyLanguage(lang) {
     updateText(document.getElementById('compactTheme'), 'compactTheme');
     updateText(document.getElementById('vibrantColor'), 'vibrantColor');
     updateText(document.getElementById('themeWord'), 'themeWord');
-    updateText(document.getElementById('defaultColor'), 'default');
+    var defaultColorEl = document.getElementById('defaultColor');
+    if (defaultColorEl) defaultColorEl.textContent = 'Gamix';
     updateText(document.getElementById('modularLapse'), 'modularLapse');
     updateText(document.getElementById('bundleLapse'), 'bundleLapse');
     updateText(document.getElementById('autoJbRetryText'), 'autoJbRetryText');

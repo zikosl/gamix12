@@ -4,39 +4,82 @@
     align-items: center;
     justify-content: center;
     min-height: 100vh;
-    gap: 1.5rem;
+    gap: 1rem;
     text-align: center;
     padding: 2rem;
+    background-image: -webkit-radial-gradient(circle at 50% 42%, rgba(98, 87, 227, 0.28) 0%, rgba(98, 87, 227, 0.06) 36%, rgba(13, 13, 26, 0) 70%);
+    background-image: radial-gradient(circle at 50% 42%, rgba(98, 87, 227, 0.28) 0%, rgba(98, 87, 227, 0.06) 36%, rgba(13, 13, 26, 0) 70%);
+}
+
+.cache-logo-wrap {
+    padding: 10px;
+    border-radius: 30px;
+    border: 1px solid rgba(139, 130, 255, 0.32);
+    background: rgba(98, 87, 227, 0.12);
+    margin-bottom: 4px;
+}
+
+.cache-logo {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    display: block;
+    box-shadow: 0 16px 40px rgba(98, 87, 227, 0.45);
+}
+
+.cache-brand {
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: 0.24em;
+    padding-left: 0.24em;
+    color: #ffffff;
 }
 
 .cache-title {
-    font-size: 1.5rem;
+    font-size: 1rem;
     font-weight: 600;
-    color: #fff;
-    margin-bottom: 5px;
+    color: #a8a1ff;
+    letter-spacing: 0.04em;
 }
 
 .cache-subtitle {
-    font-size: 1rem;
-    color: rgba(255, 255, 255, 0.55);
+    font-size: 0.92rem;
+    color: rgba(226, 224, 255, 0.7);
     min-height: 1.5em;
 }
 
 .progress-bar-wrap {
-    width: 280px;
-    height: 8px;
-    background: rgba(255, 255, 255, 0.12);
+    width: 300px;
+    max-width: 82vw;
+    height: 10px;
+    background: #1a1a33;
+    border: 1px solid rgba(139, 130, 255, 0.22);
     border-radius: 9999px;
     overflow: hidden;
-    margin-top: 10px;
+    margin-top: 8px;
+    padding: 2px;
 }
 
 .progress-bar-fill {
     height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, #3b82f6, #60a5fa);
+    background: -webkit-linear-gradient(90deg, #6257e3, #8b82ff);
+    background: linear-gradient(90deg, #6257e3, #8b82ff);
     border-radius: 9999px;
+    box-shadow: 0 0 12px rgba(98, 87, 227, 0.65);
     transition: width 0.3s ease;
+}
+
+.cache-footer {
+    font-size: 0.85rem;
+    color: rgba(226, 224, 255, 0.6);
+    letter-spacing: 0.04em;
+}
+
+.cache-fw {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #a8a1ff;
 }
 
 #cacheFrame {

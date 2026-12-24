@@ -4,29 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-    <title>WebKitty</title>
+    <title>Gamix</title>
     <meta name="description"
-        content="WebKitty is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.04." />
-    <meta name="author" content="ArabPixel">
+        content="Gamix is a sleek, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.04." />
+    <meta name="author" content="Gamix">
+    <meta name="theme-color" content="#6257E3">
     <meta name="keywords"
-        content="PS4, PlayStation 4, webkit exploit, jailbreak, psfree lapse, cssfontface, WebKitty, PSFree Enhanced, cssfontface, lapse, netctrl, slopkit, relapse">
+        content="Gamix, PS4, PlayStation 4, webkit exploit, jailbreak, psfree lapse, cssfontface, lapse, netctrl, slopkit, relapse">
 
 
     <!-- Facebook / Discord / WhatsApp -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="WebKitty">
+    <meta property="og:title" content="Gamix">
     <meta property="og:description"
-        content="WebKitty is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.04.">
-    <meta property="og:image" content="http://webkitty.arabpixel.net/includes/assets/icons/webkitty.svg">
-    <meta property="og:url" content="http://webkitty.arabpixel.net">
+        content="Gamix is a sleek, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.04.">
+    <meta property="og:image" content="https://gamix.openzey.com/includes/assets/icons/gamix-logo.png">
+    <meta property="og:url" content="https://gamix.openzey.com">
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="WebKitty">
+    <meta name="twitter:title" content="Gamix">
     <meta name="twitter:description"
-        content="WebKitty is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.04.">
-    <meta name="twitter:image" content="http://webkitty.arabpixel.net/includes/assets/icons/webkitty.svg">
+        content="Gamix is a sleek, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.04.">
+    <meta name="twitter:image" content="https://gamix.openzey.com/includes/assets/icons/gamix-logo.png">
     <link rel="icon" href="./includes/assets/icons/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="./includes/assets/icons/gamix-logo.png">
     <link rel="stylesheet" id="main-stylesheet" href="">
     <link rel="stylesheet" id="color-stylesheet" href="">
     <script>
@@ -53,7 +55,7 @@
         if (isThisPS4 && goToHttps && !isLocalServer && isCurrentHTTPS) {
             if (confirm("You are currently using HTTPS, which prevents loading payloads through a local bin/elf loader servers, switch to http instead? (recommended)")) {
                 window.abortLoading = true;
-                window.location.href = "http://webkitty.arabpixel.net";
+                window.location.href = "http://gamix.openzey.com";
             } else {
                 localStorage.setItem("dontHTTPS", "1");
             }
@@ -67,7 +69,13 @@
             opacity-100">
             <!-- Header Buttons -->
             <header class="absolute top-6 left-6 flex space-x-3 rtl:space-x-reverse z-10">
-                <div>
+                <div class="gamix-header-left">
+                    <div class="gamix-brand-lockup" aria-label="Gamix">
+                        <span class="gamix-brand-icon">
+                            <img src="./includes/assets/icons/gamix-mark.svg" alt="Gamix Logo">
+                        </span>
+                        <span class="gamix-brand-wordmark">GAMIX</span>
+                    </div>
                     <button onclick="settingsPopup()"
                         class="settings-btn p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors text-white/80 hover:text-white"
                         title="Settings">
@@ -108,20 +116,26 @@
                 </button>
             </header>
 
-            <!-- PS Button -->
-            <button id="pslogo">
+            <!-- Gamix Hero Launch Button -->
+            <button id="pslogo" aria-label="Start Gamix Jailbreak">
                 <div id="ps-logo-container"
                     class="relative group cursor-pointer flex flex-col items-center justify-center p-8 rounded-full bg-white/5 hover:bg-white/10 transition-all duration-300 transform hover:scale-102">
-                    <svg id="ps-logo" class="w-32 h-32 transition-all duration-500 ease-in-out" viewBox="0 0 32 32"
-                        fill="#3B82F6" xmlns="http://www.w3.org/2000/svg">
-                        <g id="SVGRepo_iconCarrier">
-                            <path
-                                d="M0.69116 21.9548C-0.506476 22.7935 -0.284724 24.2384 2.44769 25.1419C5.18011 26.0455 8.35603 26.2323 11.1505 25.729C11.0707 25.729 11.3102 25.729 11.1505 25.729V22.8774L8.43588 23.8C7.39792 24.1355 6.35997 24.2194 5.32202 23.9677C4.5236 23.7161 4.68328 23.2129 5.64139 22.7935L11.1505 20.7806V17.6774L3.48565 20.4452C2.52754 20.7806 1.56943 21.2839 0.69116 21.9548ZM19.2146 9.37419V17.5097C22.4881 19.1871 25.0431 17.5097 25.0431 13.1484C25.0431 8.70323 23.5261 6.69032 19.1348 5.09677C16.8193 4.25806 14.4241 3.50323 12.0288 3V27.2387L17.6178 29V8.61935C17.6178 7.69677 17.6178 7.02581 18.2565 7.27742C19.1348 7.52903 19.2146 8.45161 19.2146 9.37419ZM29.5941 20.0258C27.2787 19.1871 24.8036 18.8516 22.4083 19.1032C21.0779 19.1906 19.8294 19.5869 18.5759 20.0258V23.2968L23.7656 21.2839C24.8036 20.9484 25.8415 20.8645 26.8795 21.1161C27.6779 21.3677 27.5182 21.871 26.5601 22.2903L18.5759 25.3935V28.5806L29.5941 24.3032C30.3925 23.9677 31.1111 23.5484 31.7499 22.8774C32.3088 22.0387 32.0692 20.8645 29.5941 20.0258Z">
-                            </path>
+                    <span class="gamix-hero-ring"></span>
+                    <svg id="ps-logo" class="w-32 h-32 transition-all duration-500 ease-in-out" viewBox="198 150 680 680"
+                        fill="#FFFFFF" xmlns="http://www.w3.org/2000/svg">
+                        <g fill-rule="evenodd">
+                            <path d="M839 182 L788 288 L537 402 L423 632 L423 637 L513 706 L599 643 L631 583 L502 583 L614 506 L746 506 L656 685 L514 798 L330 660 L499 324 Z"/>
+                            <path d="M516 270 L446 324 L469 330 L468 333 L375 509 L342 411 L293 395 L275 395 L250 406 L239 420 Q235 390 245 369 Q257 351 281 348 L316 311 Z M380 327 L348 358 L313 349 Z"/>
+                            <path d="M772 320 L723 414 L576 452 L516 498 L558 412 Z"/>
+                            <path d="M331 442 L363 535 L307 645 L270 559 Z"/>
                         </g>
                     </svg>
                 </div>
             </button>
+            <div class="gamix-hero-wordmark">
+                <span class="gamix-hero-title">GAMIX</span>
+                <span class="gamix-hero-tagline">PS4 EXPLOIT HOST</span>
+            </div>
             <h3 class="text-white/70 text-lg mt-4" id="click-to-start-text"></h3>
             <button onclick="clearInterval(autoJbInterval);"
                 class="hidden mt-2 bg-red-600 hover:bg-red-700 p-3 rounded font-semibold transition-colors"
@@ -134,7 +148,7 @@
                 <p id="exploitChainLabel" class="text-white/70 text-lg mb-4">-</p>
             </div>
             <a class="hidden secondHostBtn bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center"
-                href="http://webkitty.arabpixel.net/" style="text-decoration: none;">
+                href="http://gamix.openzey.com/" style="text-decoration: none;">
                 <button
                     class="bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center">Load
                     payloads using a PayLoader - External link</button>
@@ -164,6 +178,30 @@
                         <span class="text-lg font-semibold text-white/90 select-none">nexHEN</span>
                     </label>
                 </div>
+            </div>
+
+            <!-- Gamix Social & Website Links -->
+            <div class="gamix-links gamix-hero-links">
+                <a href="https://www.instagram.com/gamix.official/" target="_blank" rel="noopener noreferrer"
+                    class="gamix-link-pill gamix-link-ig" aria-label="Gamix on Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>@gamix.official</span>
+                </a>
+                <a href="http://gamix.openzey.com/" target="_blank" rel="noopener noreferrer"
+                    class="gamix-link-pill gamix-link-web" aria-label="Gamix Website">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <span>gamix.openzey.com</span>
+                </a>
             </div>
 
             <!-- Scroll Down Icon -->
@@ -422,7 +460,7 @@
                     </div>
                     <a hidden
                         class="secondHostBtn w-full bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center"
-                        href="http://webkitty.arabpixel.net/" style="text-decoration: none;">
+                        href="http://gamix.openzey.com/" style="text-decoration: none;">
                         <button
                             class="w-full bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center">Load
                             payloads using a payload loader - External link</button>
@@ -437,11 +475,36 @@
     <div class="fixed inset-0 bg-black/50 z-50 flex backdrop-blur-sm items-center justify-center p-4 hidden"
         id="about-popup-overlay">
         <div id="about-popup" class="bg-gray-800 p-6 rounded-lg shadow-xl w-full max-w-md">
-            <h2 class="text-2xl font-bold">About WebKitty</h2>
+            <div class="gamix-about-header">
+                <img src="./includes/assets/icons/gamix-logo.png" alt="Gamix" class="gamix-about-logo">
+                <h2 class="text-2xl font-bold">About Gamix</h2>
+            </div>
             <div class="space-y-2 text-white/80">
                 <p>Version: 2.0</p>
                 <p>A feature rich exploit host to jailbreak your PS4</p>
                 <p>Hosted on GitHub</p>
+            </div>
+            <div class="gamix-links gamix-about-links">
+                <a href="https://www.instagram.com/gamix.official/" target="_blank" rel="noopener noreferrer"
+                    class="gamix-link-pill gamix-link-ig" aria-label="Gamix on Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>@gamix.official</span>
+                </a>
+                <a href="http://gamix.openzey.com/" target="_blank" rel="noopener noreferrer"
+                    class="gamix-link-pill gamix-link-web" aria-label="Gamix Website">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <span>gamix.openzey.com</span>
+                </a>
             </div>
             <div id="PS4FWOK" class="mt-4">
                 <h3 class="text-l font-bold mb-4">Supported PS4 firmware</h3>
@@ -501,7 +564,7 @@
         id="settings-popup-overlay">
         <div id="settings-popup"
             class="bg-gray-800 p-6 rounded-lg shadow-xl w-full max-w-lg max-h-[90vh] overflow-y-auto">
-            <h2 class="text-2xl font-bold mb-4">WebKitty settings</h2>
+            <h2 class="text-2xl font-bold mb-4">Gamix settings</h2>
             <!-- Choose GoldHEN version -->
             <div id="chooseGoldHEN" class="mb-4">
                 <h3 class="text-lg font-semibold mb-2" id="ghVer">GoldHEN Versions</h3>
@@ -749,7 +812,7 @@
                 <div class="radio-group space-y-2 flex flex-wrap" id="colors">
                     <label class="flex items-center text-white/80">
                         <input type="radio" name="colorTheme" value="default" onchange="setTheme(this.value);">
-                        <p id="defaultColor">Default</p>
+                        <p id="defaultColor">Gamix</p>
                     </label>
                     <label class="flex items-center text-white/80">
                         <input type="radio" name="colorTheme" value="vibrant" onchange="setTheme(this.value);">

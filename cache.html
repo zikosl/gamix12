@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-    <title>WebKitty - Caching</title>
-    <meta name="author" content="ArabPixel">
+    <title>Gamix - Caching</title>
+    <meta name="author" content="Gamix">
+    <meta name="theme-color" content="#6257E3">
+    <link rel="icon" href="./includes/assets/icons/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="./includes/css/colors/default.css">
     <link rel="stylesheet" href="./includes/css/layouts/index.css">
     <link rel="stylesheet" href="./includes/css/cache.css">
@@ -14,14 +16,18 @@
 <body class="bg-gray-900 text-white">
     <main class="mainContainer">
         <section class="cache-screen">
-            <div class="cache-title">Caching WebKitty</div>
+            <div class="cache-logo-wrap">
+                <img src="./includes/assets/icons/gamix-logo.png" alt="Gamix Logo" class="cache-logo">
+            </div>
+            <div class="cache-brand">GAMIX</div>
+            <div class="cache-title">Caching Gamix</div>
             <div class="progress-bar-wrap">
                 <div class="progress-bar-fill" id="progressFill"></div>
             </div>
             <div class="cache-subtitle" id="cacheStatus">Preparing...</div>
         </section>
-        <div class="absolute bottom-10 text-center w-full">Firmware-Based Caching System</div>
-        <div id="fwElement" style="bottom: 1rem;" class="absolute text-center w-full"></div>
+        <div class="cache-footer absolute bottom-10 text-center w-full">gamix.openzey.com &middot; @gamix.official &middot; Firmware-Based Caching System</div>
+        <div id="fwElement" style="bottom: 1rem;" class="cache-fw absolute text-center w-full"></div>
     </main>
 
     <iframe id="cacheFrame" src="about:blank"></iframe>
